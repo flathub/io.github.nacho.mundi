@@ -22,7 +22,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/nacho/mundi.git
-        commit: 153e4300ca7b840795e758e35c61336f2ec4a254
+        commit: 1a49fa65a01d7a828233ef3fb51921c0e13fd00a
       # cargo-sources.json needs to be placed before the
       # copying, otherwise the config will just be empty
       - cargo-sources.json
